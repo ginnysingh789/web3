@@ -19,4 +19,4 @@ function findHash(prefix){
 const result=findHash('00000')
 console.log(result.input);
 console.log(result.hashValue)
-console.log()
+console.log("h")
